@@ -1,0 +1,272 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< com.AdReserva:BackendAdReserva >-------------------
+[INFO] Building BackendAdReserva 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.5.7:run (default-cli) > test-compile @ BackendAdReserva >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ BackendAdReserva ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ BackendAdReserva ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 28 source files with javac [debug parameters release 21] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ BackendAdReserva ---
+[INFO] skip non existing resourceDirectory C:\Users\Razse\Downloads\asda\IntegraUPT\IntegraUPT\Integraupt-Backend\BackendAdReserva\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ BackendAdReserva ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 21] to target\test-classes
+[INFO] 
+[INFO] <<< spring-boot:3.5.7:run (default-cli) < test-compile @ BackendAdReserva <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.5.7:run (default-cli) @ BackendAdReserva ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.7)
+
+2025-11-21T18:28:23.954-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] c.AdReserva.BackendAdReservaApplication  : Starting BackendAdReservaApplication using Java 21.0.8 with PID 4228 (C:\Users\Razse\Downloads\asda\IntegraUPT\IntegraUPT\Integraupt-Backend\BackendAdReserva\target\classes started by Razse in C:\Users\Razse\Downloads\asda\IntegraUPT\IntegraUPT\Integraupt-Backend\BackendAdReserva)
+2025-11-21T18:28:23.960-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] c.AdReserva.BackendAdReservaApplication  : No active profile set, falling back to 1 default profile: "default"
+2025-11-21T18:28:24.129-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-11-21T18:28:24.129-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-11-21T18:28:26.028-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-21T18:28:26.138-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 98 ms. Found 6 JPA repository interfaces.
+2025-11-21T18:28:26.884-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8088 (http)
+2025-11-21T18:28:26.900-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-21T18:28:26.901-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-11-21T18:28:26.947-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-21T18:28:26.949-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2817 ms
+2025-11-21T18:28:27.121-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-21T18:28:27.175-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-21T18:28:27.210-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-21T18:28:27.508-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-21T18:28:27.542-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-21T18:28:27.719-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4301856d
+2025-11-21T18:28:27.721-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-21T18:28:27.765-05:00  WARN 4228 --- [BackendAdReserva] [  restartedMain] org.hibernate.dialect.Dialect            : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-11-21T18:28:27.769-05:00  WARN 4228 --- [BackendAdReserva] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-21T18:28:27.788-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 5.5.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-21T18:28:28.669-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-21T18:28:28.672-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-21T18:28:28.939-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-11-21T18:28:29.129-05:00  WARN 4228 --- [BackendAdReserva] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-21T18:28:29.466-05:00  WARN 4228 --- [BackendAdReserva] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-11-21T18:28:29.497-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8088 (http) with context path '/'
+2025-11-21T18:28:29.505-05:00  INFO 4228 --- [BackendAdReserva] [  restartedMain] c.AdReserva.BackendAdReservaApplication  : Started BackendAdReservaApplication in 6.834 seconds (process running for 8.195)
+2025-11-21T20:01:58.000-05:00  INFO 4228 --- [BackendAdReserva] [nio-8088-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-21T20:01:58.004-05:00  INFO 4228 --- [BackendAdReserva] [nio-8088-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-21T20:01:58.007-05:00  INFO 4228 --- [BackendAdReserva] [nio-8088-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+Hibernate: 
+    SELECT
+        DISTINCT Tipo 
+    FROM
+        espacio 
+    ORDER BY
+        Tipo
+Hibernate: 
+    SELECT
+        r.IdReserva AS reserva_id,
+        r.Estado AS estado,
+        r.fechaReserva AS fecha_reserva,
+        r.fechaSolicitud AS fecha_solicitud,
+        r.DescripcionUso AS descripcion_uso,
+        r.CantidadEstudiantes AS cantidad_estudiantes,
+        e.Codigo AS espacio_codigo,
+        e.Nombre AS espacio_nombre,
+        e.Tipo AS espacio_tipo,
+        esc.IdEscuela AS escuela_id,
+        esc.Nombre AS escuela_nombre,
+        fac.IdFacultad AS facultad_id,
+        fac.Nombre AS facultad_nombre,
+        bh.Nombre AS bloque_nombre,
+        bh.HoraInicio AS hora_inicio,
+        bh.HoraFinal AS hora_fin,
+        c.Nombre AS curso_nombre,
+        u.IdUsuario AS solicitante_id,
+        u.Nombre AS solicitante_nombre,
+        u.Apellido AS solicitante_apellido,
+        ua.CorreoU AS solicitante_correo,
+        rg.Accion AS ultima_accion,
+        rg.Motivo AS motivo,
+        rg.Comentarios AS comentarios,
+        rg.FechaGestion AS fecha_gestion,
+        ug.IdUsuario AS gestor_id,
+        ug.Nombre AS gestor_nombre,
+        ug.Apellido AS gestor_apellido 
+    FROM
+        reserva r 
+    INNER JOIN
+        usuario u 
+            ON u.IdUsuario = r.usuario 
+    LEFT JOIN
+        usuario_auth ua 
+            ON ua.IdUsuario = u.IdUsuario 
+    INNER JOIN
+        espacio e 
+            ON e.IdEspacio = r.espacio 
+    INNER JOIN
+        escuela esc 
+            ON esc.IdEscuela = e.Escuela 
+    INNER JOIN
+        facultad fac 
+            ON fac.IdFacultad = esc.IdFacultad 
+    INNER JOIN
+        bloqueshorarios bh 
+            ON bh.IdBloque = r.bloque 
+    INNER JOIN
+        cursos c 
+            ON c.IdCurso = r.curso 
+    LEFT JOIN
+        (     SELECT
+            g1.*     
+        FROM
+            reserva_gestion g1     
+        INNER JOIN
+            (         SELECT
+                IdReserva, MAX(FechaGestion) AS FechaGestion         
+            FROM
+                reserva_gestion         
+            GROUP BY
+                IdReserva     ) g2 
+                ON g1.IdReserva = g2.IdReserva 
+                AND g1.FechaGestion = g2.FechaGestion ) rg 
+        ON rg.IdReserva = r.IdReserva 
+    LEFT JOIN
+        usuario ug 
+            ON ug.IdUsuario = rg.UsuarioGestion 
+    WHERE
+        (
+            ? IS NULL 
+            OR r.Estado = ?
+        )   
+        AND (
+            ? IS NULL 
+            OR e.Tipo = ?
+        )   
+        AND (
+            ? IS NULL 
+            OR fac.IdFacultad = ?
+        )   
+        AND (
+            ? IS NULL 
+            OR esc.IdEscuela = ?
+        )   
+        AND (
+            ? IS NULL 
+            OR r.fechaReserva = ?
+        )   
+        AND (
+            ? IS NULL 
+            OR         LOWER(e.Nombre) LIKE LOWER(CONCAT('%', ?, '%')) 
+            OR         LOWER(e.Codigo) LIKE LOWER(CONCAT('%', ?, '%')) 
+            OR         LOWER(CONCAT(u.Nombre, ' ', u.Apellido)) LIKE LOWER(CONCAT('%', ?, '%'))   
+        ) 
+    ORDER BY
+        r.fechaSolicitud DESC,
+        r.IdReserva DESC 
+Hibernate: 
+    SELECT
+        r.Estado AS estado,
+        COUNT(*) AS total 
+    FROM
+        reserva r 
+    INNER JOIN
+        espacio e 
+            ON e.IdEspacio = r.espacio 
+    INNER JOIN
+        escuela esc 
+            ON esc.IdEscuela = e.Escuela 
+    INNER JOIN
+        facultad fac 
+            ON fac.IdFacultad = esc.IdFacultad 
+    WHERE
+        (
+            ? IS NULL 
+            OR e.Tipo = ?
+        )   
+        AND (
+            ? IS NULL 
+            OR fac.IdFacultad = ?
+        )   
+        AND (
+            ? IS NULL 
+            OR esc.IdEscuela = ?
+        )   
+        AND (
+            ? IS NULL 
+            OR r.fechaReserva = ?
+        )   
+        AND (
+            ? IS NULL 
+            OR         LOWER(e.Nombre) LIKE LOWER(CONCAT('%', ?, '%')) 
+            OR         LOWER(e.Codigo) LIKE LOWER(CONCAT('%', ?, '%')) 
+            OR         LOWER((SELECT
+                CONCAT(u.Nombre, ' ', u.Apellido) 
+            FROM
+                usuario u 
+            WHERE
+                u.IdUsuario = r.usuario)) LIKE LOWER(CONCAT('%', ?, '%'))   
+        ) 
+    GROUP BY
+        r.Estado 
+Hibernate: 
+    select
+        f1_0.IdFacultad,
+        f1_0.Abreviatura,
+        f1_0.Nombre 
+    from
+        facultad f1_0
+Hibernate: 
+    select
+        e1_0.IdEscuela,
+        e1_0.IdFacultad,
+        e1_0.Nombre 
+    from
+        escuela e1_0
+Hibernate: 
+    SELECT
+        DISTINCT Tipo 
+    FROM
+        espacio 
+    ORDER BY
+        Tipo
+Hibernate: 
+    select
+        f1_0.IdFacultad,
+        f1_0.Abreviatura,
+        f1_0.Nombre 
+    from
+        facultad f1_0
+Hibernate: 
+    select
+        e1_0.IdEscuela,
+        e1_0.IdFacultad,
+        e1_0.Nombre 
+    from
+        escuela e1_0
+2025-11-21T20:14:00.280-05:00  WARN 4228 --- [BackendAdReserva] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=8m30s982ms903µs100ns).
+2025-11-21T22:19:17.804-05:00  WARN 4228 --- [BackendAdReserva] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2h5m21s56ms902µs600ns).
+2025-11-21T22:23:00.309-05:00  INFO 4228 --- [BackendAdReserva] [ionShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-21T22:23:00.392-05:00  INFO 4228 --- [BackendAdReserva] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-11-21T22:23:00.402-05:00  INFO 4228 --- [BackendAdReserva] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-21T22:23:00.408-05:00  INFO 4228 --- [BackendAdReserva] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-21T22:23:00.426-05:00  INFO 4228 --- [BackendAdReserva] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

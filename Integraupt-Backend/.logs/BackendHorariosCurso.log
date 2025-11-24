@@ -1,0 +1,129 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------< com.horariocurso:horariocurso-backend >----------------
+[INFO] Building horariocurso-backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.5.7:run (default-cli) > test-compile @ horariocurso-backend >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ horariocurso-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ horariocurso-backend ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ horariocurso-backend ---
+[INFO] skip non existing resourceDirectory C:\Users\Razse\Downloads\asda\IntegraUPT\IntegraUPT\Integraupt-Backend\BackendHorariosCurso\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ horariocurso-backend ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:3.5.7:run (default-cli) < test-compile @ horariocurso-backend <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.5.7:run (default-cli) @ horariocurso-backend ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.7)
+
+2025-11-21T18:28:05.148-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] c.h.HorariocursoBackendApplication       : Starting HorariocursoBackendApplication using Java 21.0.8 with PID 16016 (C:\Users\Razse\Downloads\asda\IntegraUPT\IntegraUPT\Integraupt-Backend\BackendHorariosCurso\target\classes started by Razse in C:\Users\Razse\Downloads\asda\IntegraUPT\IntegraUPT\Integraupt-Backend\BackendHorariosCurso)
+2025-11-21T18:28:05.192-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] c.h.HorariocursoBackendApplication       : No active profile set, falling back to 1 default profile: "default"
+2025-11-21T18:28:06.739-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-11-21T18:28:06.746-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-11-21T18:28:14.792-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-21T18:28:15.078-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 154 ms. Found 1 JPA repository interface.
+2025-11-21T18:28:17.070-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
+2025-11-21T18:28:17.111-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-21T18:28:17.112-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-11-21T18:28:17.241-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-21T18:28:17.326-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 10565 ms
+2025-11-21T18:28:17.992-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-21T18:28:18.106-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-21T18:28:18.177-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-21T18:28:18.774-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-21T18:28:18.848-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-21T18:28:19.271-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@43067e0b
+2025-11-21T18:28:19.275-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-21T18:28:19.461-05:00  WARN 16016 --- [horariocurso-backend] [  restartedMain] org.hibernate.dialect.Dialect            : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-11-21T18:28:19.516-05:00  WARN 16016 --- [horariocurso-backend] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-21T18:28:19.557-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 5.5.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-21T18:28:21.609-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-21T18:28:21.614-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-21T18:28:22.236-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-11-21T18:28:22.968-05:00  WARN 16016 --- [horariocurso-backend] [  restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2025-11-21T18:28:23.247-05:00  WARN 16016 --- [horariocurso-backend] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-11-21T18:28:23.357-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path '/'
+2025-11-21T18:28:23.379-05:00  INFO 16016 --- [horariocurso-backend] [  restartedMain] c.h.HorariocursoBackendApplication       : Started HorariocursoBackendApplication in 23.043 seconds (process running for 24.802)
+2025-11-21T20:01:57.377-05:00  INFO 16016 --- [horariocurso-backend] [nio-8083-exec-4] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-21T20:01:57.380-05:00  INFO 16016 --- [horariocurso-backend] [nio-8083-exec-4] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-21T20:01:57.387-05:00  INFO 16016 --- [horariocurso-backend] [nio-8083-exec-4] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+Hibernate: SELECT hc.IdHorarioCurso      AS idHorarioCurso,
+       hc.Curso               AS curso,
+       hc.Docente             AS docente,
+       hc.Espacio             AS espacio,
+       hc.Bloque              AS bloque,
+       hc.DiaSemana           AS diaSemana,
+       hc.FechaInicio         AS fechaInicio,
+       hc.FechaFin            AS fechaFin,
+       hc.Estado              AS estado,
+       c.Nombre               AS nombreCurso,
+       CONCAT(u.Nombre, ' ', u.Apellido) AS nombreDocente,
+       e.Nombre               AS nombreEspacio,
+       e.Codigo               AS codigoEspacio,
+       b.Nombre               AS nombreBloque,
+       DATE_FORMAT(b.HoraInicio, '%H:%i') AS horaInicio,
+       DATE_FORMAT(b.HoraFinal, '%H:%i') AS horaFinal
+FROM horario_curso hc
+LEFT JOIN cursos c ON c.IdCurso = hc.Curso
+LEFT JOIN usuario u ON u.IdUsuario = hc.Docente
+LEFT JOIN espacio e ON e.IdEspacio = hc.Espacio
+LEFT JOIN bloqueshorarios b ON b.IdBloque = hc.Bloque
+ORDER BY hc.IdHorarioCurso DESC
+
+Hibernate: SELECT hc.IdHorarioCurso      AS idHorarioCurso,
+       hc.Curso               AS curso,
+       hc.Docente             AS docente,
+       hc.Espacio             AS espacio,
+       hc.Bloque              AS bloque,
+       hc.DiaSemana           AS diaSemana,
+       hc.FechaInicio         AS fechaInicio,
+       hc.FechaFin            AS fechaFin,
+       hc.Estado              AS estado,
+       c.Nombre               AS nombreCurso,
+       CONCAT(u.Nombre, ' ', u.Apellido) AS nombreDocente,
+       e.Nombre               AS nombreEspacio,
+       e.Codigo               AS codigoEspacio,
+       b.Nombre               AS nombreBloque,
+       DATE_FORMAT(b.HoraInicio, '%H:%i') AS horaInicio,
+       DATE_FORMAT(b.HoraFinal, '%H:%i') AS horaFinal
+FROM horario_curso hc
+LEFT JOIN cursos c ON c.IdCurso = hc.Curso
+LEFT JOIN usuario u ON u.IdUsuario = hc.Docente
+LEFT JOIN espacio e ON e.IdEspacio = hc.Espacio
+LEFT JOIN bloqueshorarios b ON b.IdBloque = hc.Bloque
+ORDER BY hc.IdHorarioCurso DESC
+
+2025-11-21T20:13:59.347-05:00  WARN 16016 --- [horariocurso-backend] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=8m8s403ms230µs900ns).
+2025-11-21T20:33:46.943-05:00  WARN 16016 --- [horariocurso-backend] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=19m47s595ms973µs100ns).
+2025-11-21T22:19:20.083-05:00  WARN 16016 --- [horariocurso-backend] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h45m36s672ms611µs200ns).
+2025-11-21T22:23:00.349-05:00  INFO 16016 --- [horariocurso-backend] [ionShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-21T22:23:00.399-05:00  INFO 16016 --- [horariocurso-backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-11-21T22:23:00.409-05:00  INFO 16016 --- [horariocurso-backend] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-21T22:23:00.418-05:00  INFO 16016 --- [horariocurso-backend] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-21T22:23:00.430-05:00  INFO 16016 --- [horariocurso-backend] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

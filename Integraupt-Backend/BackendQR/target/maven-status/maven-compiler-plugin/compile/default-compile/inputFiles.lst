@@ -1,0 +1,14 @@
+c:\LA REAL 2025\Integraupt-Backend\BackendQR\src\main\java\com\integraupt\qr\controller\ApiExceptionHandler.java
+c:\LA REAL 2025\Integraupt-Backend\BackendQR\src\main\java\com\integraupt\qr\controller\ReservaQrController.java
+c:\LA REAL 2025\Integraupt-Backend\BackendQR\src\main\java\com\integraupt\qr\dto\ApiError.java
+c:\LA REAL 2025\Integraupt-Backend\BackendQR\src\main\java\com\integraupt\qr\dto\ReservaInfo.java
+c:\LA REAL 2025\Integraupt-Backend\BackendQR\src\main\java\com\integraupt\qr\dto\ReservaQrRequest.java
+c:\LA REAL 2025\Integraupt-Backend\BackendQR\src\main\java\com\integraupt\qr\dto\ReservaQrResponse.java
+c:\LA REAL 2025\Integraupt-Backend\BackendQR\src\main\java\com\integraupt\qr\dto\ReservaQrVerificationResponse.java
+c:\LA REAL 2025\Integraupt-Backend\BackendQR\src\main\java\com\integraupt\qr\exception\ReservaQrNotFoundException.java
+c:\LA REAL 2025\Integraupt-Backend\BackendQR\src\main\java\com\integraupt\qr\model\ReservaQrData.java
+c:\LA REAL 2025\Integraupt-Backend\BackendQR\src\main\java\com\integraupt\qr\QrIntreUptReservaApplication.java
+c:\LA REAL 2025\Integraupt-Backend\BackendQR\src\main\java\com\integraupt\qr\service\QrGeneratorService.java
+c:\LA REAL 2025\Integraupt-Backend\BackendQR\src\main\java\com\integraupt\qr\service\ReservaQrService.java
+c:\LA REAL 2025\Integraupt-Backend\BackendQR\src\main\java\com\integraupt\qr\service\storage\FileReservaQrStorage.java
+c:\LA REAL 2025\Integraupt-Backend\BackendQR\src\main\java\com\integraupt\qr\service\storage\ReservaQrStorage.java

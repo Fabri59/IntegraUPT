@@ -1,0 +1,75 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< com.inicidencia:BackendInicidencia >-----------------
+[INFO] Building BackendInicidencia 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.5.7:run (default-cli) > test-compile @ BackendInicidencia >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ BackendInicidencia ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ BackendInicidencia ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ BackendInicidencia ---
+[INFO] skip non existing resourceDirectory C:\Users\Razse\Downloads\asda\IntegraUPT\IntegraUPT\Integraupt-Backend\BackendInicidencia\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ BackendInicidencia ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:3.5.7:run (default-cli) < test-compile @ BackendInicidencia <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.5.7:run (default-cli) @ BackendInicidencia ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.7)
+
+2025-11-21T18:28:01.251-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] c.i.BackendInicidenciaApplication        : Starting BackendInicidenciaApplication using Java 21.0.8 with PID 21264 (C:\Users\Razse\Downloads\asda\IntegraUPT\IntegraUPT\Integraupt-Backend\BackendInicidencia\target\classes started by Razse in C:\Users\Razse\Downloads\asda\IntegraUPT\IntegraUPT\Integraupt-Backend\BackendInicidencia)
+2025-11-21T18:28:01.265-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] c.i.BackendInicidenciaApplication        : No active profile set, falling back to 1 default profile: "default"
+2025-11-21T18:28:01.436-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-11-21T18:28:01.436-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-11-21T18:28:07.373-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-21T18:28:08.589-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 1059 ms. Found 4 JPA repository interfaces.
+2025-11-21T18:28:11.902-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+2025-11-21T18:28:11.968-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-21T18:28:11.969-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-11-21T18:28:12.134-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-21T18:28:12.136-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 10697 ms
+2025-11-21T18:28:13.822-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-21T18:28:14.105-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-21T18:28:14.358-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-21T18:28:15.599-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-21T18:28:15.700-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-21T18:28:16.263-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@424d192e
+2025-11-21T18:28:16.269-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-21T18:28:16.372-05:00  WARN 21264 --- [BackendInicidencia] [  restartedMain] org.hibernate.dialect.Dialect            : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-11-21T18:28:16.380-05:00  WARN 21264 --- [BackendInicidencia] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-21T18:28:16.429-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 5.5.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-21T18:28:19.126-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-21T18:28:19.132-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-21T18:28:20.229-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-11-21T18:28:26.685-05:00  WARN 21264 --- [BackendInicidencia] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-11-21T18:28:26.723-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+2025-11-21T18:28:26.732-05:00  INFO 21264 --- [BackendInicidencia] [  restartedMain] c.i.BackendInicidenciaApplication        : Started BackendInicidenciaApplication in 26.923 seconds (process running for 28.506)
+2025-11-21T22:18:59.256-05:00  WARN 21264 --- [BackendInicidencia] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2h13m14s849ms312µs600ns).
+2025-11-21T22:23:00.431-05:00  INFO 21264 --- [BackendInicidencia] [ionShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-21T22:23:00.513-05:00  INFO 21264 --- [BackendInicidencia] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-11-21T22:23:00.539-05:00  INFO 21264 --- [BackendInicidencia] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'

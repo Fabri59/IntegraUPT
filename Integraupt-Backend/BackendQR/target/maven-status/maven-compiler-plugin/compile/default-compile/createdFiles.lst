@@ -1,0 +1,14 @@
+com\integraupt\qr\controller\ApiExceptionHandler.class
+com\integraupt\qr\service\storage\FileReservaQrStorage.class
+com\integraupt\qr\service\ReservaQrService.class
+com\integraupt\qr\dto\ReservaInfo.class
+com\integraupt\qr\dto\ApiError.class
+com\integraupt\qr\exception\ReservaQrNotFoundException.class
+com\integraupt\qr\controller\ReservaQrController.class
+com\integraupt\qr\dto\ReservaQrResponse.class
+com\integraupt\qr\dto\ReservaQrVerificationResponse.class
+com\integraupt\qr\QrIntreUptReservaApplication.class
+com\integraupt\qr\service\QrGeneratorService.class
+com\integraupt\qr\dto\ReservaQrRequest.class
+com\integraupt\qr\model\ReservaQrData.class
+com\integraupt\qr\service\storage\ReservaQrStorage.class

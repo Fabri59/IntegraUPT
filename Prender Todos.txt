@@ -1,0 +1,2 @@
+./start-all-backends.sh        --- En el GIT usa este comando
+control + c                    --- Apaga todos los  Backend
